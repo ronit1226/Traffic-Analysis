@@ -16,11 +16,11 @@ This project detects and tracks vehicles in a traffic video, counts vehicles per
 ## Project Structure
 
 Traffic Analysis/
-│── main.py # Main Python script
-│── Traffic.mp4 # Input video (place your own here)
-│── output.mp4 # Processed output video (generated after run)
-│── vehicle_output.csv # CSV log of detected vehicles (generated after run)
-│── README.md # Project documentation
+1. main.py # Main Python script
+2. Traffic.mp4 # Input video (place your own here)
+3. output.mp4 # Processed output video (generated after run)
+4. vehicle_output.csv # CSV log of detected vehicles (generated after run)
+5. README.md # Project documentation
 
 
 ---
@@ -69,14 +69,14 @@ CSV saved as 'vehicle_output.csv'
 
 ## CSV File:
 
-Vehicle ID	Lane	Frame	Time (s)
+Vehicle ID	Lane	Frame   	Time (s)
 1	         2  	34	      1.13
-2	         1	    56	      1.87
-3	         3	    78	      2.60
+2	         1	   56	      1.87
+3	         3	   78	      2.60
 
 
 ## Requirements
-Python 3.8+
+Python 3.13+
 
 YOLOv8 model file will be auto-downloaded on first run.
 
@@ -86,5 +86,5 @@ YOLOv8 model file will be auto-downloaded on first run.
 3. Works best on roads with visible lane boundaries.
 
 
-Author: Avishek Mitra
+Author: Ronit Mitra
 Language: Python 3.13.3
